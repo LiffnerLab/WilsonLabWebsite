@@ -1,0 +1,14 @@
+# Papers not yet on ORCID. They're dropped automatically once ORCID lists the same DOI,
+# and a preprint is hidden once its journal version (same title) appears.
+- title: Establishment of split-TurboID in Plasmodium falciparum facilitates identification of a PfAlba2 protein interaction network during late blood stage development
+  authors: [Zadow ME, Siddiqui G, Balan B, Morrow JP, Gilberger T, Jex AR, MacRaild CA, Creek DJ, Wilson DW]
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.11.10.765625
+  type: preprint
+- title: Functional characterisation and identification of a core interactome of Plasmodium regulatory protein Alba4
+  authors: [Zadow ME, Siddiqui G, Balan B, Morrow JP, Jex AR, MacRaild CA, Creek DJ, Wilson DW]
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.11.10.765626
+  type: preprint

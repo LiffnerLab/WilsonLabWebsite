@@ -122,6 +122,9 @@ def main():
     site = load("site.yml")
     fallback = json.load(open(DATA / "publications_fallback.json", encoding="utf-8"))
     works = (fetch_orcid(site["orcid"], fallback) if site.get("orcid") else None) or fallback
+    # Papers missing from ORCID (e.g. new preprints) can be added in data/extra_publications.yml
+    have = {(w.get("doi") or "").lower() for w in works}
+    works = works + [e for e in (load("extra_publications.yml") or []) if e["doi"].lower() not in have]
     hidden = {str(d).lower() for d in (load("hidden_publications.yml") or [])}
     works = [w for w in works if (w.get("doi") or "").lower() not in hidden]
     published, preprints = split_publications(works)
