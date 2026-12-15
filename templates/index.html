@@ -125,9 +125,16 @@
   {% endif %}
   {% if people.alumni %}
   <h3 class="display small">Alumni</h3>
-  <ul class="alumni">
-    {% for a in people.alumni %}<li>{{ a.years }} · <strong>{{ a.name }}</strong>, {{ a.role | md }}</li>{% endfor %}
-  </ul>
+  <div class="alumni-groups">
+    {% for g in people.alumni %}
+    <div class="alumni-group">
+      <h4>{{ g.group }}</h4>
+      <ul class="alumni">
+        {% for a in g.people %}<li><strong>{{ a.name }}</strong> · {{ a.years }}{% if a.note %}, {{ a.note | md }}{% endif %}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
   {% endif %}
 </section>
 

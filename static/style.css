@@ -493,3 +493,6 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 @media (max-width: 900px) { .avatar.initials { width: 120px; height: 120px; font-size: 42px; } }
 @media (min-width: 901px) { .team { max-width: 1240px; gap: 44px 24px; } .team .member { flex: 0 1 200px; } }
 @media (max-width: 820px) { .team { gap: 36px 12px; } .team .member { flex: 0 1 calc(50% - 6px); } .team .member-name { font-size: 18px; } .team .member-role { font-size: 13px; } }
+.alumni-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px 48px; max-width: 1100px; margin: 24px auto 0; text-align: center; }
+.alumni-group h4 { font-family: var(--display); font-size: 26px; font-weight: 500; margin: 0 0 10px; color: var(--ink-pink); }
+.alumni-group .alumni { margin: 0; padding: 0; }
