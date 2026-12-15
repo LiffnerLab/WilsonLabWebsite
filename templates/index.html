@@ -110,7 +110,7 @@
   <div class="team">
     {% for m in people.members %}
     <div class="member{% if m.bio %} has-bio{% endif %}"{% if m.bio %} tabindex="0" role="button" aria-expanded="false"{% endif %}>
-      {{ picture(m.photo, m.name, "avatar") }}
+      {% if m.photo %}{{ picture(m.photo, m.name, "avatar") }}{% else %}<div class="avatar initials" aria-hidden="true">{% for w in m.name.split() %}{% if loop.first or loop.last %}{{ w[0] }}{% endif %}{% endfor %}</div>{% endif %}
       <div class="member-name">{{ m.name }}</div>
       <div class="member-role">{{ m.role }}</div>
       {% if m.bio %}<div class="bio-card"><p>{{ m.bio | md }}</p></div>{% endif %}

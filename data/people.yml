@@ -1,9 +1,83 @@
 # Lab members. Put photos in static/images/ and set photo: to the file name.
-members:   # bio: shown when you hover over or tap a person
+# Without a photo, a circle with the person's initials is shown.
+# bio: shown when you hover over or tap a person. Bios marked DRAFT need checking.
+members:
   - name: Danny Wilson
     role: Lab Head
     photo: ""
-    bio: "Danny is an Associate Professor in the School of Biological Sciences and a Chief Investigator of the ARC Training Centre CEA•StAR. He did his PhD on malaria vaccines and drugs at the Walter and Eliza Hall Institute (University of Melbourne), stayed on there as a postdoc and NHMRC Peter Doherty Fellow, and started his lab in Adelaide in 2014. He is also an honorary Research Fellow at the Burnet Institute."
+    bio: "Danny is an Associate Professor in the School of Biological Sciences, director of the Adelaide Discovery and Applied Parasitology Team (ADAPT) and a Chief Investigator of the ARC Training Centre CEA•StAR. He did his PhD on malaria vaccines and drugs at the Walter and Eliza Hall Institute (University of Melbourne), stayed on there as a postdoc and NHMRC Peter Doherty Fellow, and started his lab in Adelaide in 2014."
+  - name: Amogh Dyavangoudar
+    role: PhD Student
+    photo: ""
+    bio: "Amogh is developing new microscopy techniques for *Plasmodium*, co-supervised with Kishan Dholakia."
+  - name: Bhairavi Bakare
+    role: PhD Student
+    photo: ""
+    bio: "Bhairavi works on genetic tools for malaria parasites."
+  - name: Chanelle Lai
+    role: PhD Student
+    photo: ""
+    bio: "Chanelle studies merozoite surface proteins and works on genetic tools for *Plasmodium*."
+  - name: Connor Bury
+    role: Technical Officer
+    photo: ""
+    bio: "Connor leads our *Eimeria* and flystrike projects and works across all of our veterinary parasitology projects."
+  - name: Emma Mao
+    role: Postdoctoral Researcher
+    photo: ""
+    bio: "Emma leads our work on parasite replication and mitosis and contributes to antiparasitic drug discovery, including RNA-binding proteins."
+  - name: Igor Blatov
+    role: PhD Student
+    photo: ""
+    bio: "Igor works on antiparasitic drug discovery."
+  - name: Jarryd Tiu
+    role: PhD Student
+    photo: ""
+    bio: "Jarryd studies merozoite surface proteins."
+  - name: Julia Britto Monteiro
+    role: Masters Student
+    photo: ""
+    bio: "Julia studies parasite replication and mitosis."
+  - name: Kaitlin Turland
+    role: PhD Student
+    photo: ""
+    bio: "Kaitlin studies merozoite surface proteins."
+  - name: Maria Gancheva
+    role: Postdoctoral Researcher
+    photo: ""
+    bio: "Maria leads our antiparasitic drug discovery work and contributes to veterinary parasitology and vaccine development."
+  - name: Megan Jones
+    role: PhD Student
+    photo: ""
+    bio: "Megan works on helminth infections of horses, co-supervised with Ryan O'Handley."
+  - name: Meghan Zadow
+    role: PhD Student
+    photo: ""
+    bio: "Meghan studies Alba RNA-binding proteins and their roles in malaria parasite replication."
+  - name: Melanie Ridgway
+    role: Postdoctoral Researcher
+    photo: ""
+    bio: "Melanie leads our work on merozoite surface proteins and the group's genetic tools platform."
+  - name: Ornella Romeo
+    role: Lab Manager
+    photo: ""
+    bio: "Ornella manages the lab, supports the whole team and leads our sheep vaccine project."
+  - name: Saifa Ali
+    role: Masters Student
+    photo: ""
+    bio: "Saifa is developing genetic tools for *Plasmodium*."
+  - name: Shamit Singla
+    role: PhD Student
+    photo: ""
+    bio: "Shamit studies rhoptry biology in malaria parasites."
+  - name: Soledad Sarzosa Moreta
+    role: PhD Student
+    photo: ""
+    bio: "Soledad works in veterinary parasitology, co-supervised with Ryan O'Handley."
+  - name: Vanessa Gomes Morais
+    role: PhD Student
+    photo: ""
+    bio: "Vanessa studies rhoptry biology in malaria parasites."
 
 summer: []
 alumni: []

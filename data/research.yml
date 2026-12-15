@@ -1,14 +1,20 @@
 # Research themes shown on the home page. *Asterisks* make italics.
 # Add image: file-name.jpg (or .mp4 in static/video) to show a picture beside a theme.
-- title: How malaria parasites invade red blood cells
-  text: To cause disease, *Plasmodium* merozoites must invade red blood cells. We use gene editing, conditional knockdowns and advanced microscopy to work out how parasite proteins, including the rhoptry proteins CERLI1 and CERLI2, drive invasion, and why so many malaria proteins of unknown function are essential.
+- title: Merozoite surface proteins and invasion
+  text: To cause disease, *Plasmodium* merozoites must invade red blood cells. We work out how proteins on the merozoite surface and in its invasion organelles drive this process, and how antibodies against them stop invasion, to find the best targets for a malaria vaccine.
   image: ""
-- title: Antimalarial drug discovery
-  text: We find and characterise compounds that block invasion or rapidly kill blood-stage parasites, from natural products and microbial metabolites to quick-killing analogues of the antibiotic azithromycin, working closely with medicinal chemists to turn hits into leads.
+- title: Rhoptry biology
+  text: Rhoptries are specialised secretory organelles that release proteins needed for invasion. We study how rhoptries are built and how their proteins, including CERLI1 and CERLI2, work.
   image: ""
-- title: Vaccine targets and protective antibodies
-  text: We study how antibodies stop merozoites, through complement fixation, opsonisation and blocking key invasion proteins, to identify the best targets for a malaria vaccine.
+- title: Replication and RNA-binding proteins
+  text: We study how malaria parasites divide inside red blood cells, and how RNA-binding proteins such as the Alba family control gene expression during their development.
   image: ""
-- title: Parasites of livestock
-  text: Through the ARC Training Centre CEA•StAR and industry partners, we apply our drug and vaccine pipelines to *Toxoplasma gondii* and *Eimeria*, parasites that cost livestock industries dearly, and have identified lead molecules with high potency against them.
+- title: Antiparasitic drug discovery
+  text: We find and characterise compounds that block invasion or rapidly kill parasites, from natural products and microbial metabolites to quick-killing analogues of the antibiotic azithromycin, working with medicinal chemists to turn hits into leads.
+  image: ""
+- title: Veterinary parasitology and vaccines
+  text: With industry partners and the ARC Training Centre CEA•StAR, we develop drugs and vaccines for parasites of livestock, including *Toxoplasma gondii*, *Eimeria*, flystrike and helminths of horses, from the lab through to on-farm work.
+  image: ""
+- title: Genetic tools and new microscopy
+  text: We build genetic tools that let us study essential parasite genes, and develop new microscopy techniques for *Plasmodium*.
   image: ""
