@@ -80,4 +80,51 @@ members:
     bio: "Vanessa studies rhoptry biology in malaria parasites."
 
 summer: []
-alumni: []
+
+# Past members, newest first (from the lab timeline spreadsheet).
+alumni:
+  - years: "2023–2024"
+    name: Ca Dat Pham
+    role: Placement Student, then Research Assistant
+  - years: "2024"
+    name: James Maletto
+    role: Placement Student
+  - years: "2021–2024"
+    name: Mia Andrews
+    role: Summer Student, then Masters Student
+  - years: "2021–2023"
+    name: Jill Chmielewski
+    role: PhD Student
+  - years: "2023"
+    name: James Peet
+    role: Placement Student
+  - years: "2022–23"
+    name: Uyen Pham
+    role: Summer Student
+  - years: "2019–2022"
+    name: Miguel Balbin
+    role: PhD Student
+  - years: "2021–2022"
+    name: Maxim Buckley
+    role: Honours Student
+  - years: "2021–22"
+    name: Annie Green
+    role: Summer Student
+  - years: "2021–22"
+    name: Yoshi Tan
+    role: Summer Student
+  - years: "2018–2021"
+    name: Isabelle Henshall
+    role: PhD Student
+  - years: "2019–2021"
+    name: Ella Edwards
+    role: Summer Student, then Honours Student
+  - years: "2020–21"
+    name: Malachi Obst
+    role: Summer Student
+  - years: "2017–2020"
+    name: Ben Liffner
+    role: PhD Student, now heads the [Liffner Lab](https://liffnerlab.github.io/LiffnerLabWebsite/)
+  - years: "2016–2020"
+    name: Amy Burns
+    role: PhD Student
