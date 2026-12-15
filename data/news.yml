@@ -10,11 +10,6 @@
   url: https://www.embl.org/about/info/course-and-conference-office/events/bmp27-01/
   text: Danny is one of the organisers of BioMalPar XXIII, the EMBL conference on the biology and pathology of the malaria parasite, at EMBL Heidelberg (and online) on 24–26 May 2027.
 
-- date: December 2026
-  title: Maria heads off on maternity leave
-  image: news-maria-leave.jpg
-  text: We sent Maria off on maternity leave with flowers and best wishes from the whole team. Congratulations, Maria!
-
 - date: November 2026
   title: Two new preprints on Alba proteins
   url: https://doi.org/10.64898/2026.11.10.765626
@@ -30,7 +25,12 @@
   image: news-collaboration-award.jpg
   text: Ornella Romeo (School of Biological Sciences) and Connor Bury (School of Animal and Veterinary Sciences) received an Adelaide University College of Science Collaboration Staff Award for their work across our parasitology projects.
 
-- date: 2026
+- date: November 2026
+  title: Maria heads off on maternity leave
+  image: news-maria-leave.jpg
+  text: We sent Maria off on maternity leave with flowers and best wishes from the whole team. Congratulations, Maria!
+
+- date: September 2026
   title: Congratulations Dr Emma Mao!
   image: news-emma-graduation.jpg
   text: Emma graduated with her PhD, celebrated by a big turnout from the lab. Emma is continuing with us as a postdoctoral researcher, leading our work on parasite replication and mitosis.
