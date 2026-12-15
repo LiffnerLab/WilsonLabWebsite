@@ -38,6 +38,10 @@ members:
     role: Masters Student
     photo: ""
     bio: "Julia studies parasite replication and mitosis."
+  - name: Kaitlin Pekin
+    role: PhD Student
+    photo: ""
+    bio: "Kaitlin is a PhD student in the lab."
   - name: Kaitlin Turland
     role: PhD Student
     photo: ""
@@ -62,6 +66,10 @@ members:
     role: Lab Manager
     photo: ""
     bio: "Ornella manages the lab, supports the whole team and leads our sheep vaccine project."
+  - name: Quinn Mackie
+    role: PhD Student
+    photo: ""
+    bio: "Quinn first joined the lab as an undergraduate placement student and is now doing his PhD."
   - name: Saifa Ali
     role: Masters Student
     photo: ""
