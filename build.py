@@ -126,7 +126,8 @@ def main():
     works = [w for w in works if (w.get("doi") or "").lower() not in hidden]
     published, preprints = split_publications(works)
 
-    by_doi = {(w["doi"] or "").lower(): w for w in published + preprints}
+    by_doi = {(w.get("doi") or "").lower(): w for w in fallback}
+    by_doi.update({(w["doi"] or "").lower(): w for w in published + preprints})
     featured = [by_doi[d.lower()] for d in (load("featured.yml") or []) if d.lower() in by_doi]
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
