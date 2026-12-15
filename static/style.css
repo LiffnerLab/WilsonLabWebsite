@@ -497,3 +497,17 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .alumni-group h4 { font-family: var(--display); font-size: 26px; font-weight: 500; margin: 0 0 10px; color: var(--ink-pink); }
 .alumni-group .alumni { margin: 0; padding: 0; }
 .memorial { font-style: italic; font-size: 0.7em; margin-left: 4px; color: var(--muted); }
+/* Condensed alumni: one row per category, names flow inline */
+.alumni-groups { display: block; max-width: 1100px; margin: 20px auto 0; }
+.alumni-group { padding: 14px 0; border-top: 1px solid var(--line); }
+.alumni-group:last-child { border-bottom: 1px solid var(--line); }
+.alumni-group h4 { font-size: 21px; margin: 0 0 4px; }
+.alumni-group .alumni { list-style: none; font-size: 16.5px; line-height: 1.7; }
+.alumni-group .alumni li { display: inline; margin: 0; padding: 0; }
+.alumni-group .alumni li + li::before { content: "·"; margin: 0 9px; color: var(--ink-pink); }
+.alumni-group .yrs { color: var(--muted); }
+@media (min-width: 901px) {
+  .alumni-group { display: grid; grid-template-columns: 230px 1fr; gap: 24px; align-items: baseline; text-align: left; }
+  .alumni-group h4 { margin: 0; text-align: right; }
+}
+@media (min-width: 901px) { .alumni-group .alumni li { white-space: nowrap; } }
