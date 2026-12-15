@@ -1,0 +1,30 @@
+# Site-wide settings for the Wilson Lab website.
+lab_name: Wilson Lab
+title: Malaria and Apicomplexan Parasite Biology
+mission: We study how malaria and related parasites invade host cells, and use what we learn to discover new drugs and vaccines
+school_name: School of Biological Sciences
+school_url: https://www.adelaide.edu.au/biological-sciences/
+university_name: Adelaide University
+email: danny.wilson@adelaide.edu.au
+address:
+  - Molecular Life Sciences Building
+  - Adelaide University City East Campus
+  - North Terrace, Adelaide, SA, 5005
+orcid: 0000-0002-5073-1405   # publications update automatically from ORCID each week
+google_scholar: Tv0QdiwAAAAJ
+join_text: If you are interested in joining us, please get in contact.
+acknowledgement: We acknowledge the Kaurna, Barngala and Boandik peoples, the Traditional Custodians of the lands on which Adelaide University's campuses stand and on which we live and work.
+
+funders:
+  - name: Australian Research Council
+    image: funder-arc.png
+  - name: National Health and Medical Research Council
+    image: funder-nhmrc.png
+  - name: Adelaide University
+    image: funder-adelaide.png
+
+images:
+  featured_micrograph: ""
+  expansion_collage: ""
+  black_band_circles: []
+  lab_life: []

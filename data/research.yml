@@ -1,0 +1,14 @@
+# Research themes shown on the home page. *Asterisks* make italics.
+# Add image: file-name.jpg (or .mp4 in static/video) to show a picture beside a theme.
+- title: How malaria parasites invade red blood cells
+  text: To cause disease, *Plasmodium* merozoites must invade red blood cells. We use gene editing, conditional knockdowns and advanced microscopy to work out how parasite proteins, including the rhoptry proteins CERLI1 and CERLI2, drive invasion, and why so many malaria proteins of unknown function are essential.
+  image: ""
+- title: Antimalarial drug discovery
+  text: We find and characterise compounds that block invasion or rapidly kill blood-stage parasites, from natural products and microbial metabolites to quick-killing analogues of the antibiotic azithromycin, working closely with medicinal chemists to turn hits into leads.
+  image: ""
+- title: Vaccine targets and protective antibodies
+  text: We study how antibodies stop merozoites, through complement fixation, opsonisation and blocking key invasion proteins, to identify the best targets for a malaria vaccine.
+  image: ""
+- title: Parasites of livestock
+  text: Through the ARC Training Centre CEA•StAR and industry partners, we apply our drug and vaccine pipelines to *Toxoplasma gondii* and *Eimeria*, parasites that cost livestock industries dearly, and have identified lead molecules with high potency against them.
+  image: ""

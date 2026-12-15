@@ -1,0 +1,82 @@
+{% from "macros.html" import picture %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.lab_name }} · {{ site.title }}{% endblock %}</title>
+<meta name="description" content="{{ site.mission }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css?v={{ build_id }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="wordmark" href="index.html">{{ site.lab_name }}</a>
+  <nav aria-label="Main" class="nav-desktop">
+    <a href="index.html#research">Research</a>
+    <a href="news.html">News</a>
+    <a href="publications.html">Papers</a>
+    <a href="index.html#team">Team</a>
+    <a href="index.html#join">Join Us</a>
+  </nav>
+  <details class="nav-mobile">
+    <summary aria-label="Menu"><span></span><span></span></summary>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#research">Research</a>
+      <a href="news.html">News</a>
+          <a href="publications.html">Papers</a>
+      <a href="index.html#team">Team</a>
+      <a href="index.html#join">Join Us</a>
+    </nav>
+  </details>
+</header>
+
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>{{ site.lab_name }} at {{ site.university_name }}</h3>
+      {% for line in site.address %}{{ line }}<br>{% endfor %}
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+    <div class="funding-block">
+      <h3>Funding</h3>
+      <div class="funders">
+        {% for f in site.funders %}{{ picture(f.image, f.name ~ " logo", "funder") }}{% endfor %}
+      </div>
+    </div>
+    <p class="ack">{{ site.acknowledgement }}</p>
+  </div>
+  <p class="wrap copyright">© {{ year }} {{ site.lab_name }}</p>
+</footer>
+<script>
+  // Close the mobile menu after choosing a link
+  document.querySelectorAll('.nav-mobile nav a').forEach(function (a) {
+    a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });
+  });
+</script>
+<script>
+document.querySelectorAll('.member.has-bio').forEach(function (m) {
+  function toggle(e) {
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    if (e.type === 'keydown') e.preventDefault();
+    var open = !m.classList.contains('open');
+    document.querySelectorAll('.member.open').forEach(function (o) { o.classList.remove('open'); o.setAttribute('aria-expanded', 'false'); });
+    if (open) { m.classList.add('open'); m.setAttribute('aria-expanded', 'true'); }
+  }
+  m.addEventListener('click', toggle);
+  m.addEventListener('keydown', toggle);
+});
+document.addEventListener('click', function (e) {
+  if (!e.target.closest('.member.has-bio')) document.querySelectorAll('.member.open').forEach(function (o) { o.classList.remove('open'); o.setAttribute('aria-expanded', 'false'); });
+});
+</script>
+</body>
+</html>

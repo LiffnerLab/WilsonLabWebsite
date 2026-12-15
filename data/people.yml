@@ -1,0 +1,9 @@
+# Lab members. Put photos in static/images/ and set photo: to the file name.
+members:   # bio: shown when you hover over or tap a person
+  - name: Danny Wilson
+    role: Lab Head
+    photo: ""
+    bio: "Danny is an Associate Professor in the School of Biological Sciences and a Chief Investigator of the ARC Training Centre CEA•StAR. He did his PhD on malaria vaccines and drugs at the Walter and Eliza Hall Institute (University of Melbourne), stayed on there as a postdoc and NHMRC Peter Doherty Fellow, and started his lab in Adelaide in 2014. He is also an honorary Research Fellow at the Burnet Institute."
+
+summer: []
+alumni: []

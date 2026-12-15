@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "macros.html" import news_card %}
+{% block title %}News · {{ site.lab_name }}{% endblock %}
+{% block content %}
+<section class="wrap section page-top">
+  <h1 class="display">Lab News</h1>
+  <div class="news-grid">
+    {% for n in news %}{{ news_card(n) }}{% endfor %}
+  </div>
+</section>
+<div class="section"></div>
+{% endblock %}

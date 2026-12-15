@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "macros.html" import picture %}
+{% block title %}Publications · {{ site.lab_name }}{% endblock %}
+{% block content %}
+
+<section class="wrap section page-top">
+  <h1 class="display">Publications</h1>
+</section>
+
+<section class="wrap">
+  <div class="panel panel-apricot">
+    <h2 class="panel-title">Preprints</h2>
+    {% if not preprints %}<p class="muted">No preprints at the moment.</p>{% endif %}
+    <div class="pub-list">
+      {% for p in preprints %}
+      <div class="pub">
+        <h3>{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+        <p>{{ p.authors | authors }}{% if p.journal %} · <em>{{ p.journal }}</em>{% endif %}{% if p.year %} ({{ p.year }}){% endif %}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="panel panel-lilac">
+    <h2 class="panel-title">Published</h2>
+    {% for year, items in published | groupby("year") | reverse %}
+    <h3 class="year">{{ year if year else "Undated" }}</h3>
+    <div class="pub-list">
+      {% for p in items %}
+      <div class="pub">
+        <h3>{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+        <p>{{ p.authors | authors }}{% if p.journal %} · <em>{{ p.journal }}</em>{% endif %}</p>
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% endblock %}
