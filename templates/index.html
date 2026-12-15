@@ -130,7 +130,7 @@
     <div class="alumni-group">
       <h4>{{ g.group }}</h4>
       <ul class="alumni">
-        {% for a in g.people %}<li><strong>{{ a.name }}</strong> · {{ a.years }}{% if a.note %}, {{ a.note | md }}{% endif %}</li>{% endfor %}
+        {% for a in g.people %}<li><strong>{{ a.name }}</strong>{% if a.memorial %}<sup class="memorial">in loving memory</sup>{% endif %} · {{ a.years }}{% if a.note %}, {{ a.note | md }}{% endif %}</li>{% endfor %}
       </ul>
     </div>
     {% endfor %}

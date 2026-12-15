@@ -92,9 +92,6 @@ summer: []
 # Past members, grouped by category (newest first within each), from the lab timeline.
 # Someone who held several roles appears under each of them.
 alumni:
-  - group: Postdoctoral Researchers
-    people:
-      - {years: "2018–2025", name: Sonja Frölich}
   - group: PhD Students
     people:
       - {years: "2020–2025", name: Tayla Williamson}
@@ -102,7 +99,7 @@ alumni:
       - {years: "2021–2023", name: Jill Chmielewski}
       - {years: "2019–2021", name: Miguel Balbin}
       - {years: "2018–2021", name: Isabelle Henshall}
-      - {years: "2020", name: Juliana Oliveria de Souza}
+      - {years: "2020", name: Juliana Oliveria de Souza, memorial: true}
       - {years: "2017–2020", name: Ben Liffner, note: "now heads the [Liffner Lab](https://liffnerlab.github.io/LiffnerLabWebsite/)"}
       - {years: "2016–2020", name: Amy Burns}
   - group: Masters Students
@@ -114,6 +111,7 @@ alumni:
     people:
       - {years: "2021–2022", name: Maxim Buckley}
       - {years: "2021", name: Ella Edwards}
+      - {years: "2020", name: Helin Kocadag}
       - {years: "2017", name: Isabelle Henshall}
       - {years: "2016", name: Ben Liffner}
       - {years: "2015", name: Rory Leahy}
